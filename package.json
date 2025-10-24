@@ -26,12 +26,12 @@
     "docker:logs": "docker compose logs -f medusa"
   },
   "dependencies": {
-    "@medusajs/admin-sdk": "2.10.3",
-    "@medusajs/cli": "2.10.3",
-    "@medusajs/event-bus-redis": "2.10.3",
-    "@medusajs/framework": "2.10.3",
+    "@medusajs/admin-sdk": "2.11.0",
+    "@medusajs/cli": "2.11.0",
+    "@medusajs/event-bus-redis": "2.11.0",
+    "@medusajs/framework": "2.11.0",
     "@medusajs/locking-redis": "^2.10.3",
-    "@medusajs/medusa": "2.10.3",
+    "@medusajs/medusa": "2.11.0",
     "@mikro-orm/core": "6.4.3",
     "@mikro-orm/knex": "6.4.3",
     "@mikro-orm/migrations": "6.4.3",
